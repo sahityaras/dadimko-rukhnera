@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta content="20260507133518" name="dtb:uid"/>
+    <meta content="0" name="dtb:depth"/>
+    <meta content="0" name="dtb:totalPageCount"/>
+    <meta content="0" name="dtb:maxPageNumber"/>
+  </head>
+  <docTitle>
+    <text>दाडिमको रूखनेर</text>
+  </docTitle>
+  <navMap>
+    <navPoint id="chapter_0">
+      <navLabel>
+        <text>आवरण पृष्ठ</text>
+      </navLabel>
+      <content src="text/coverpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_1">
+      <navLabel>
+        <text>शीर्षक पृष्ठ</text>
+      </navLabel>
+      <content src="text/titlepage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_2">
+      <navLabel>
+        <text>प्रतिलिपि अधिकार पृष्ठ</text>
+      </navLabel>
+      <content src="text/copyrightpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_3">
+      <navLabel>
+        <text>विषयसूची</text>
+      </navLabel>
+      <content src="text/tocpage.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_4">
+      <navLabel>
+        <text>निद्रा</text>
+      </navLabel>
+      <content src="text/nidra.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_5">
+      <navLabel>
+        <text>बेलामा</text>
+      </navLabel>
+      <content src="text/belama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_6">
+      <navLabel>
+        <text>फर्सीको झोल</text>
+      </navLabel>
+      <content src="text/pharsiko-jhola.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_7">
+      <navLabel>
+        <text>मातृभाषाको लागि</text>
+      </navLabel>
+      <content src="text/matrribhashako-lagi.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_8">
+      <navLabel>
+        <text>कट्टरता</text>
+      </navLabel>
+      <content src="text/kattarata.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_9">
+      <navLabel>
+        <text>नर-नारी</text>
+      </navLabel>
+      <content src="text/nara-nari.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_10">
+      <navLabel>
+        <text>नेपाली भाषा</text>
+      </navLabel>
+      <content src="text/nepali-bhasha.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_11">
+      <navLabel>
+        <text>श्रीपञ्चमीको दिन २०१०</text>
+      </navLabel>
+      <content src="text/shripanchamiko-dina-2010.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_12">
+      <navLabel>
+        <text>दान</text>
+      </navLabel>
+      <content src="text/dana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_13">
+      <navLabel>
+        <text>भ्रमणको महत्त्व</text>
+      </navLabel>
+      <content src="text/bhramanako-mahattva.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_14">
+      <navLabel>
+        <text>साहित्यमा शिवत्व</text>
+      </navLabel>
+      <content src="text/sahityama-shivatva.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_15">
+      <navLabel>
+        <text>धुम्रपानको क्षमा-प्रार्थना</text>
+      </navLabel>
+      <content src="text/dhumrapanako-kshama-prarthana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_16">
+      <navLabel>
+        <text>कवि हुने धूनमा</text>
+      </navLabel>
+      <content src="text/kavi-hune-dhunama.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_17">
+      <navLabel>
+        <text>दाडिमको रूखनेर</text>
+      </navLabel>
+      <content src="text/dadimako-rukhanera.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_18">
+      <navLabel>
+        <text>म सुवासिनीमान्छे भए के गर्ने थिएँ !</text>
+      </navLabel>
+      <content src="text/ma-suvasinimanche-bhae-ke-garne-thie.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_19">
+      <navLabel>
+        <text>शिशुभक्षकका लागि क्षमा-प्रार्थना</text>
+      </navLabel>
+      <content src="text/shishubhakshakaka-lagi-kshama-prarthana.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_20">
+      <navLabel>
+        <text>साँढे</text>
+      </navLabel>
+      <content src="text/sadhe.xhtml"/>
+    </navPoint>
+    <navPoint id="chapter_21">
+      <navLabel>
+        <text>मेरो पाल्पा-तान्सेनतर्फको यात्रा</text>
+      </navLabel>
+      <content src="text/mero-palpa-tansenatarphako-yatra.xhtml"/>
+    </navPoint>
+  </navMap>
+</ncx>
